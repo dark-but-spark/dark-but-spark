@@ -31,10 +31,5 @@ jobs:
           plugin_languages_threshold: 0.5%
           plugin_languages_categories: programming, markup
           plugin_languages_colors: github
+          plugin_languages_other: yes
           plugin_languages_analysis_timeout: 20
-
-          # 作息 / 习惯
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_charts: no
