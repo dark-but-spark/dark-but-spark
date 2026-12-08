@@ -2,37 +2,38 @@
 
 我是 **dark-but-spark**（大黑塔），南方科技大学计算机专业 **大三** 学生。
 
-喜欢折腾各种小项目：从 CPU 设计、宏布局强化学习，到给喜欢的游戏写 mod 工具。
+平时喜欢折腾些小项目：游戏 mod 工具、AI 辅助工具、CPU 设计…… 最近在啃编译原理和强化学习。
 希望能在这里结识更多志同道合的朋友，一起交流学习 🎉
 
 ### 🔭 最近在做
 
-- **[EXPlace](https://github.com/dark-but-spark/EXPlace)** —— 基于 EXPlace（ICLR 2026）的宏布局强化学习，目标是让**奖励信号 / 评估标签与真实 PPA 对齐**。
-  目前把 OpenROAD post-GRT / post-DRT 的真实时序指标接进训练回路，正在解决 label fidelity 的问题。
-  `Python · PyTorch · OpenROAD · DREAMPlace`
+- **[cpu-course-ai-assessment](https://github.com/sus-core-agent/cpu-course-ai-assessment)** —— 计算机组成原理期末机考系统（组织 [@sus-core-agent](https://github.com/sus-core-agent)）。
+  学生把作业推进 Organization 仓库，教师按**固定 commit SHA** 在教师机自动完成 Vivado 仿真 / 综合 / 实现 / 生成 bitstream 和板级测试：
+  权限与截稿、任务队列、评分与 AI 反馈一体。　`Python · FastAPI · Vue · Tcl · Vivado`
+- **[annota](https://github.com/dark-but-spark/annota)** —— AI 论文标注 MCP 服务：读 PDF、标注发现、解释公式、写结构化笔记。
+  在 fork 上补齐了全文翻译（本地模型 + DeepSeek 兜底）、Zotero 集合级检索、检索 / 标注工具链，以及自己设计的一套标注工作流与前端。　`Python · MCP`
 - **2026 龙芯杯（NSCSCC）团体赛** —— 和 [@LiaoZiqi-GZFLS](https://github.com/LiaoZiqi-GZFLS) 组队「夜神骇客」，
   做 LA32R 三发射乱序超标量处理器核。队友维护的镜像仓库：
   [nscscc2026-loongarch-cpu](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu)　`Verilog · SpinalHDL`
 
-### 📚 正在学
+### 📚 正在学 / 打算学
 
-- 计算机体系结构 / 数字逻辑：从单周期、流水线一路做到乱序超标量
-- EDA 与物理设计：布局、时序分析（OpenROAD / DREAMPlace）与强化学习的结合
-- DSAA（数据结构与算法）、离散数学、人工智能
+- **现在**：编译原理、强化学习
+- **之后**：算法设计、计算机网络、操作系统
 
-### 🧰 一些仓库
+### 🧰 一些开源项目
 
 | 项目 | 是什么 | 技术栈 |
 |---|---|---|
-| [EXPlace](https://github.com/dark-but-spark/EXPlace) | 宏布局强化学习：奖励权重与真实 PPA 对齐 | Python · PyTorch |
-| [nscscc2026-loongarch-cpu](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu) | 2026 龙芯杯 CPU 设计仓库镜像（LA32R 三发射乱序超标量核） | Verilog · SpinalHDL |
-| [SUSTech-PHY104B-Yellow-Pages](https://github.com/dark-but-spark/SUSTech-PHY104B-Yellow-Pages) | 南方科技大学基础物理实验电子版黄历（在维护） | HTML |
-| [PCFish-Tool](https://github.com/dark-but-spark/PCFish-Tool) | 《PC FISH》非官方辅助工具：MelonLoader 插件版 + 机制分析 | C# |
-| [CS202ComputerOrganization](https://github.com/dark-but-spark/CS202ComputerOrganization) | 计算机组成原理课程实验 | Assembly |
-| [CS307Database-engine-project](https://github.com/dark-but-spark/CS307Database-engine-project) | 数据库引擎课设：从零实现简易 SQL 引擎 | Java |
+| [cpu-course-ai-assessment](https://github.com/sus-core-agent/cpu-course-ai-assessment) | 计组期末机考系统：Git 提交 → 教师机 Vivado 全流程自动评测 | Python · Vue · Tcl |
+| [annota](https://github.com/dark-but-spark/annota) | 论文标注 MCP 服务：全文翻译、Zotero 检索、结构化笔记 | Python |
+| [PCFish-Tool](https://github.com/dark-but-spark/PCFish-Tool) | 《PC FISH》非官方研究/辅助工具：MelonLoader 插件 + 繁殖与合成机制分析 | C# |
+| [WoooLoop-Tool](https://github.com/dark-but-spark/WoooLoop-Tool) | 《WooLoop》非官方辅助工具：一键安装 + 游戏内面板 | C# |
+| [ORO](https://github.com/dark-but-spark/ORO) | 语义分割模型集合：UNet / MultiResUNet（医学图像） | Python · PyTorch |
+| [SUSTech-PHY104B-Yellow-Pages](https://github.com/dark-but-spark/SUSTech-PHY104B-Yellow-Pages) | 南科大基础物理实验电子版黄历（长期维护的小站点） | HTML |
 | [dark-but-spark.github.io](https://github.com/dark-but-spark/dark-but-spark.github.io) | 个人博客源码 | JavaScript |
 
-这个仓库（`dark-but-spark/dark-but-spark`）是我学习过程中写的一些散装代码，分语言存放（`c++` / `java` / `js` / `python` / `rust` / `latex` …），
+这个仓库（`dark-but-spark/dark-but-spark`）是我学习过程中写的一些散装代码，按语言分目录存放（`c++` / `java` / `js` / `python` / `rust` / `latex` …），
 希望能对你有所帮助，也希望能得到你的反馈和建议。
 
 我还建立了一个 [blog](https://dark-but-spark.github.io/) ，记录学习过程中的一些笔记和心得体会，欢迎大家前往查看和交流。
