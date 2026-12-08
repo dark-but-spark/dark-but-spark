@@ -1,0 +1,40 @@
+name: Metrics
+
+# 自己生成统计卡片（github-metrics.svg 提交到本仓库），
+# 避免 github-readme-stats 公共实例限流导致的坏图
+on:
+  schedule:
+    - cron: "30 21 * * *" # 每天 UTC 21:30（北京时间 05:30）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # 想统计私有仓库贡献的话，加一个 classic PAT（scope: repo）存成 METRICS_TOKEN
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          filename: github-metrics.svg
+          template: classic
+          config_timezone: Asia/Shanghai
+          config_display: large
+          base: header, activity, community, repositories, metadata
+
+          # 语言占比
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 0.5%
+          plugin_languages_categories: programming, markup
+          plugin_languages_colors: github
+          plugin_languages_analysis_timeout: 20
+
+          # 作息 / 习惯
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_charts: no

@@ -1,0 +1,33 @@
+name: Generate Snake
+
+# 生成「贡献贪吃蛇」SVG，推送到 output 分支，README 里通过 raw 链接引用
+on:
+  schedule:
+    - cron: "0 21 * * *" # 每天 UTC 21:00（北京时间 05:00）
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 生成 snake svg
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: 推送到 output 分支
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
